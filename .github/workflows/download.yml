@@ -59,7 +59,7 @@ jobs:
             echo "No YT_COOKIES secret set"
           fi
 
-      - name: Download playlist (per video: 240p, else 360p, else 480p)
+      - name: "Download playlist (240p, else 360p, else 480p)"
         env:
           URL: ${{ inputs.url }}
           AUDIO: ${{ inputs.audio_only }}
